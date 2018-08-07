@@ -1,6 +1,4 @@
-This page contains a list of the available actions in the mission action table, ordered by how far along they are at being implemented.
-
-I wanted to use colours but unfortunately GitHub doesn't seem to allow this 😢.
+This page contains a list of the available actions in the mission action table. I wanted to use coloured table cells but unfortunately GitHub doesn't seem to allow this 😢.
 
 Please note that if an action is marked as 'not understood' it doesn't necessarily means I don't know what it does, but I haven't yet tried to process it in a mission file and thus don't want to assume it's behaviour.
 
