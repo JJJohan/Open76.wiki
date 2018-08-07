@@ -1,6 +1,6 @@
 This page contains a list of the available actions in the mission action table. I wanted to use coloured table cells but unfortunately GitHub doesn't seem to allow this 😢.
 
-Please note that if an action is marked as 'not understood' it doesn't necessarily means I don't know what it does, but I haven't yet tried to process it in a mission file and thus don't want to assume it's behaviour.
+Please note that if an action is marked as 'not understood' it doesn't necessarily mean that I don't know what it does, perhaps I haven't tried to process it in a mission file yet and thus didn't want to assume it's behaviour.
 
 | Action Name      | Understood | Parameter Count | Parameters                                    | Description / Notes                                                                                                                                                                        | Return Value Used |
 |------------------|------------|-----------------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
